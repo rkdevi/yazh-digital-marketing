@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://yazhdigital.netlify.app/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/img/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/img/services/social-media.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/img/services/meta-ads.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/img/services/website-designing.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/img/services/ai-video.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/img/services/logo-design.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/img/services/content-creation.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/img/services/google-business-profile.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/img/services/seo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/img/services/poster-design.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/site-gadg.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/site-mindfulart.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/site-yazh-innovations.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/site-aaran-writer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/google-business-offer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/ai-video-offer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/meta-ads-offer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/website-new-year-offer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/gadg-skullcandy-riff2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/pov-digital-marketing.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/gadg-skullcandy-inkd.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yazhdigital.netlify.app/assets/portfolio/before-the-strategy.jpg</image:loc></image:image>
+  </url>
+</urlset>

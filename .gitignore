@@ -1,0 +1,11 @@
+# Working folders that are not part of the website
+Reference/
+source-photos/
+portfolio-videos/
+
+# Editor / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
